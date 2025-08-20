@@ -1,0 +1,2 @@
+def pa():
+    print("ahmed")
